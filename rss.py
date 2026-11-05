@@ -44,17 +44,17 @@ if software_heading:
             link = link_tag["href"] if link_tag else "https://tbwcjw.github.io/tbwcjw#software-projects"
             create_entry(title, desc, link, "Software Project")
 
-# just For Fun projects
-jff_heading = soup.find("h2", string=lambda s: s and "Just For Fun projects" in s)
-if jff_heading:
-    jff_list = jff_heading.find_next_sibling("div", class_="list-group")
-    if jff_list:
-        for item in jff_list.select(".list-group-item"):
+# gists/snippets
+gist_heading = soup.find("h2", string=lambda s: s and "Gists/Snippets" in s)
+if gist_heading:
+    gist_list = gist_heading.find_next_sibling("div", class_="list-group")
+    if gist_list:
+        for item in gist_list.select(".list-group-item"):
             title = item.h5.get_text(strip=True)
             desc = item.p.get_text(strip=True)
             link_tag = item.find("a", href=True)
-            link = link_tag["href"] if link_tag else "https://tbwcjw.github.io/tbwcjw#jff-projects"
-            create_entry(title, desc, link, "Just For Fun Project")
+            link = link_tag["href"] if link_tag else "https://tbwcjw.github.io/tbwcjw#gists"
+            create_entry(title, desc, link, "Gist/Snippet")
 
 # notes
 notes_heading = soup.find("h2", string=lambda s: s and "Notes" in s)
