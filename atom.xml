@@ -3,16 +3,17 @@
   <title>tbwcjw.online Feed</title>
   <link href="https://tbwcjw.github.io/tbwcjw/" rel="alternate"/>
   <link href="https://tbwcjw.github.io/tbwcjw/atom_feed.xml" rel="self"/>
-  <updated>2026-11-04T05:30:52Z</updated>
+  <updated>2026-11-05T06:21:25Z</updated>
   <id>https://tbwcjw.github.io/tbwcjw/</id>
   <author>
     <name>tbwcjw</name>
   </author>
   <entry>
-    <title>nxducominer</title>
-    <link href="https://github.com/tbwcjw/nxducominer"/>
-    <id>https://github.com/tbwcjw/nxducominer</id>
-    <summary>A mining application on the Nintendo Switch for the cryptocurrencyduinocoin. Multithreaded with web dashboard and IoT integration.</summary>
+    <title>ps3ezDNS</title>
+    <link href="https://github.com/tbwcjw/ps3ezDNS"/>
+    <id>https://github.com/tbwcjw/ps3ezDNS</id>
+    <summary>A PS3 DNS configuration application that lets you save and quickly swap custom DNS profiles
+              for different games and online revival projects.</summary>
     <author>
       <name>tbwcjw</name>
     </author>
@@ -23,17 +24,6 @@
     <link href="https://github.com/tbwcjw/arduino-ps3mapi"/>
     <id>https://github.com/tbwcjw/arduino-ps3mapi</id>
     <summary>An Arduino library to monitor &amp; control homebrewed PS3s running webMAN using PS3MAPI.</summary>
-    <author>
-      <name>tbwcjw</name>
-    </author>
-    <category term="Software Project"/>
-  </entry>
-  <entry>
-    <title>ezDNS</title>
-    <link href="https://github.com/tbwcjw/ps3ezDNS"/>
-    <id>https://github.com/tbwcjw/ps3ezDNS</id>
-    <summary>A PS3 DNS configuration application that lets you save and quickly swap custom DNS profiles
-              for different games and online revival projects.</summary>
     <author>
       <name>tbwcjw</name>
     </author>
@@ -57,17 +47,67 @@
     <author>
       <name>tbwcjw</name>
     </author>
-    <category term="Just For Fun Project"/>
+    <category term="Software Project"/>
   </entry>
   <entry>
-    <title>nxcgol</title>
-    <link href="https://github.com/tbwcjw/nxcgol"/>
-    <id>https://github.com/tbwcjw/nxcgol</id>
-    <summary>An implementation of Conway's Game of Life for the Nintendo Switch.</summary>
+    <title>ps3ducominer</title>
+    <link href="https://github.com/tbwcjw/nxducominer"/>
+    <id>https://github.com/tbwcjw/nxducominer</id>
+    <summary>A mining application on the Playstation 3 for the cryptocurrencyduinocoin. Multithreaded with web dashboard and IoT integration. A port ofnxducominer.</summary>
     <author>
       <name>tbwcjw</name>
     </author>
-    <category term="Just For Fun Project"/>
+    <category term="Software Project"/>
+  </entry>
+  <entry>
+    <title>nxducominer</title>
+    <link href="https://github.com/tbwcjw/nxducominer"/>
+    <id>https://github.com/tbwcjw/nxducominer</id>
+    <summary>A mining application on the Nintendo Switch for the cryptocurrencyduinocoin. Multithreaded with web dashboard and IoT integration.</summary>
+    <author>
+      <name>tbwcjw</name>
+    </author>
+    <category term="Software Project"/>
+  </entry>
+  <entry>
+    <title>hisgen.py</title>
+    <link href="https://gist.github.com/tbwcjw/f7650b2d6db909c77f2e1d09656b4048"/>
+    <id>https://gist.github.com/tbwcjw/f7650b2d6db909c77f2e1d09656b4048</id>
+    <summary>A simple way to generate PARAM.HIS from a single file with timestamp markers</summary>
+    <author>
+      <name>tbwcjw</name>
+    </author>
+    <category term="Gist/Snippet"/>
+  </entry>
+  <entry>
+    <title>alert.h</title>
+    <link href="https://gist.github.com/tbwcjw/8bbdf1d5a990c04e57ff5866d12cd586"/>
+    <id>https://gist.github.com/tbwcjw/8bbdf1d5a990c04e57ff5866d12cd586</id>
+    <summary>Abuse the msg dialog to play system sounds (PSL1GHT/PS3dev)</summary>
+    <author>
+      <name>tbwcjw</name>
+    </author>
+    <category term="Gist/Snippet"/>
+  </entry>
+  <entry>
+    <title>padAnyPressed.c</title>
+    <link href="https://gist.github.com/tbwcjw/f76b8b00b797f45012d24a5152d6ad84"/>
+    <id>https://gist.github.com/tbwcjw/f76b8b00b797f45012d24a5152d6ad84</id>
+    <summary>Detect if any button on any port pressed (PSL1GHT/PS3dev)</summary>
+    <author>
+      <name>tbwcjw</name>
+    </author>
+    <category term="Gist/Snippet"/>
+  </entry>
+  <entry>
+    <title>BakeCompositeMesh.cs</title>
+    <link href="https://gist.github.com/tbwcjw/1106760c8a9616e6a350ca22c799623c"/>
+    <id>https://gist.github.com/tbwcjw/1106760c8a9616e6a350ca22c799623c</id>
+    <summary>A Unity Editor tool that combines all child meshes of a selected GameObject into a single mesh with preserved materials and submeshes, and creates a new GameObject with the combined mesh and composited collider</summary>
+    <author>
+      <name>tbwcjw</name>
+    </author>
+    <category term="Gist/Snippet"/>
   </entry>
   <entry>
     <title>PSL1GHT Documentation</title>
