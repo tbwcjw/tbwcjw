@@ -3,7 +3,7 @@
   <title>tbwcjw.online Feed</title>
   <link href="https://tbwcjw.github.io/tbwcjw/" rel="alternate"/>
   <link href="https://tbwcjw.github.io/tbwcjw/atom_feed.xml" rel="self"/>
-  <updated>2026-12-05T22:13:18Z</updated>
+  <updated>2026-12-18T06:20:16Z</updated>
   <id>https://tbwcjw.github.io/tbwcjw/</id>
   <author>
     <name>tbwcjw</name>
@@ -63,8 +63,8 @@
   </entry>
   <entry>
     <title>ps3ducominer</title>
-    <link href="https://github.com/tbwcjw/nxducominer"/>
-    <id>https://github.com/tbwcjw/nxducominer</id>
+    <link href="https://github.com/tbwcjw/ps3ducominer"/>
+    <id>https://github.com/tbwcjw/ps3ducominer</id>
     <summary>A mining application on the Playstation 3 for the cryptocurrencyduinocoin. Multithreaded with web dashboard and IoT integration. A port ofnxducominer.</summary>
     <author>
       <name>tbwcjw</name>
@@ -72,10 +72,10 @@
     <category term="Software Project"/>
   </entry>
   <entry>
-    <title>nxducominer</title>
-    <link href="https://github.com/tbwcjw/nxducominer"/>
-    <id>https://github.com/tbwcjw/nxducominer</id>
-    <summary>A mining application on the Nintendo Switch for the cryptocurrencyduinocoin. Multithreaded with web dashboard and IoT integration.</summary>
+    <title>ps3mongoose</title>
+    <link href="https://github.com/tbwcjw/ps3mongoose"/>
+    <id>https://github.com/tbwcjw/ps3mongoose</id>
+    <summary>An implementation of CesantaMongooseembedded web server for the PS3.</summary>
     <author>
       <name>tbwcjw</name>
     </author>
